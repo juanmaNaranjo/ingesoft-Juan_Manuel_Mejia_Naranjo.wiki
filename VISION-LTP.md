@@ -9,7 +9,7 @@
 ### 2.1. Oportunidad de negocios:
 •	LTP ofrece a los usuarios poder aprender a su propio ritmo y desde cualquier lugar, aprovechando así todos esos ratos libres que tenemos en nuestro día a día, la aplicación contara con módulos o actividades y algunas pistas en los test de evaluación extra para quienes paguen por  la versión premium, la versión gratuita contara un publicidad paga para obtener pistas en los test de evaluación.
 
-### ## 2.2. Declaración de problema:
+## 2.2. Declaración de problema:
 
 ## 3.   Descripciones de la parte interesada y del usuario
 
@@ -25,8 +25,8 @@
 •	La app utilizara objetos virtuales de aprendizaje los cuales ayudara para que la forma de aprender sea más didáctica.
 
 
-## ### 6: Restricciones
+ ### 6: Restricciones
 •	Tener accesos de cualquier lugar del mundo. 
 •	Actualizaciones a futuro 
-## ### 7: Rangos de calidad
+ ### 7: Rangos de calidad
 •	En la mayor parte casos los software tiene fallos, ya que varios desarrolladores no manejan los superiores estándares de calidad, los cuales resultan muy fundamental para llevar a cabo nuestra App, debido a que por medio de la utilización de las pruebas unitaria nos damos cuenta de que la app cumpla de manera correcta con lo deseado.
