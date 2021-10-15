@@ -1,11 +1,32 @@
-# Documento de visión 
-
 ## 1.	Introducción:
 ### 1.1.	Propósito:
-El objetivo de este documento es brindar una idea clara, acerca de las características y beneficios del proyecto, así como también del proceso de desarrollo y recolección de la información; con el fin de analizar y definir las necesidades del sistema para gestión de clientes
+•	La finalidad de este archivo es brindar una iniciativa clara, sobre las propiedades y beneficios del proyecto, así como además del proceso de desarrollo.
 ### 1.2.	Alcance:
-El alcance de este documento apunta específicamente al sistema para gestión de clientes, el cual estará abarcando diversas necesidades, las cuales van desde la gestión de personas y empresas, hasta la autenticación y licenciamiento; así como también el manejo de la base de datos, módulos de cartera, reportes y formularios e interfaces gráficas. De esta manera las empresas tendrán la facilidad de tener un mejor proceso de mercadeo.
-### 1.3.	Referencia:
--	Plan de desarrollos software.
--	Funciones del producto
+•	El alcance de este documento para la App para aprender a programar es mostrar todas las etapas y funcionalidades que llevara esta, el publico hacia quien va dirigido.
+### 1.3	visión general:
+•	En este documento está una completa especificación tanto de las etapas y procesos, así como además utilidades, funcionalidades y fines de este plan de programa
+## 2.   Posicionamiento:
+### 2.1. Oportunidad de negocios:
+•	LTP ofrece a los usuarios poder aprender a su propio ritmo y desde cualquier lugar, aprovechando así todos esos ratos libres que tenemos en nuestro día a día, la aplicación contara con módulos o actividades y algunas pistas en los test de evaluación extra para quienes paguen por  la versión premium, la versión gratuita contara un publicidad paga para obtener pistas en los test de evaluación.
 
+### ## 2.2. Declaración de problema:
+
+## 3.   Descripciones de la parte interesada y del usuario
+
+## 4. Visión general del producto
+##   
+
+
+
+## 5: Características del producto
+
+•	Las personas podrán utilizar la aplicación desde cualquier parte aprovechando los ratos libres, siempre y cuando lleven el dispositivo móvil
+•	Las personas pueden aprende a su ritmo, completando cada uno de los módulos propuestos para el aprendizaje
+•	La app utilizara objetos virtuales de aprendizaje los cuales ayudara para que la forma de aprender sea más didáctica.
+
+
+## ### 6: Restricciones
+•	Tener accesos de cualquier lugar del mundo. 
+•	Actualizaciones a futuro 
+## ### 7: Rangos de calidad
+•	En la mayor parte casos los software tiene fallos, ya que varios desarrolladores no manejan los superiores estándares de calidad, los cuales resultan muy fundamental para llevar a cabo nuestra App, debido a que por medio de la utilización de las pruebas unitaria nos damos cuenta de que la app cumpla de manera correcta con lo deseado.
