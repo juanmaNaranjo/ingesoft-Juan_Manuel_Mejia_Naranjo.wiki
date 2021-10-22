@@ -1,1 +1,2 @@
-aqui van los requisistos
+## Ayuda en línea:
+El apoyo online es una de las fortalezas de nuestra App, debido a que manejamos la probabilidad de tener soporte las 24 horas del día, lo que nuestro conjunto de soporte mirara la novedad, para de esta forma tomar la mejor solución a nuestros propios consumidores, si se necesita, debido a que nuestra aplicativo manejara un reporte de errores para de esta forma poder ofrecer la mejor solución viable a nuestros propios consumidores y como retroalimentación en caso de una actualización. 
