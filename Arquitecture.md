@@ -1,0 +1,1 @@
+patrón de arquitectura a usar
