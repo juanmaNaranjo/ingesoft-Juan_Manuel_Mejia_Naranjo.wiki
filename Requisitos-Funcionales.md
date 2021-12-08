@@ -1,2 +1,14 @@
-## Ayuda en línea:
-El apoyo online es una de las fortalezas de nuestra App, debido a que manejamos la probabilidad de tener soporte las 24 horas del día, lo que nuestro conjunto de soporte mirara la novedad, para de esta forma tomar la mejor solución a nuestros propios consumidores, si se necesita, debido a que nuestra aplicativo manejara un reporte de errores para de esta forma poder ofrecer la mejor solución viable a nuestros propios consumidores y como retroalimentación en caso de una actualización. 
+## RF1: Registro 
+-	El sistema registrar un usuario nuevo 
+## RF2: Inicio de sesión
+-	El sistema valida la información de un usuario registrado en el sistema, para iniciar sesión 
+## RF3: modificar perfil
+-	El sistema permitirá modificar al usuario su información 
+## RF4: inscribir curso
+## RF5: objetos virtuales de aprendizaje 
+-	El sistema mostrara la información a través de objetos virtuales para el aprendizaje 
+## RF7: avances del curso
+-	el sistema mostrara a el usuario el porcentaje del curso que ha avanzado 
+## RF8: evaluación
+-	el sistema evaluara al usuario en las diferentes pruebas 
+
