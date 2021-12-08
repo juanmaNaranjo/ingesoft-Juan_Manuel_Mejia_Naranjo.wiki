@@ -1,5 +1,9 @@
 ## RF1: Registro 
 -	El sistema registrar un usuario nuevo 
+
+![](https://drive.google.com/file/d/1-Gztca9Ia7JlC8CYPtu0lFgQOSjOigv0/view?usp=sharing)
+
+
 ## RF2: Inicio de sesión
 -	El sistema valida la información de un usuario registrado en el sistema, para iniciar sesión 
 ## RF3: modificar perfil
