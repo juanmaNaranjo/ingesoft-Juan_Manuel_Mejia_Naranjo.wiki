@@ -1,5 +1,8 @@
 ## RF1: Registro 
 -	El sistema registrar un usuario nuevo 
+
+
+
 ![RF1](https://github.com/juanmaNaranjo/ingesoft-Juan_Manuel_Mejia_Naranjo/blob/main/Captura.PNG)
 
 
