@@ -1,14 +1,14 @@
-## RNF 1: Guías
+## RNF_1: Guías
 -	La primera vez que el usuario ingrese al sistema, se mostrará la opción de realizar un tutorial para que conozca la forma de usar el sistema
 
 ![RNF1](https://github.com/juanmaNaranjo/ingesoft-Juan_Manuel_Mejia_Naranjo/blob/main/wiki_imagenes/RNF1.PNG)
 
-## RNF 2: OFFLINE
+## RNF_2: OFFLINE
 -	El usuario podrá usar la aplicación sin estar conectado a internet, una vez este se conecte a una red se sincronizarán los avances 
 
 ![RNF2](https://github.com/juanmaNaranjo/ingesoft-Juan_Manuel_Mejia_Naranjo/blob/main/wiki_imagenes/RNF2.PNG)
 
-## RNF 3 Ayuda en línea: 
+## RNF_3 Ayuda en línea: 
 -	La ayuda en línea está disponible para dar soporte las 24 horas del día.
 
 ![RNF3](https://github.com/juanmaNaranjo/ingesoft-Juan_Manuel_Mejia_Naranjo/blob/main/wiki_imagenes/RNF3.PNG)
