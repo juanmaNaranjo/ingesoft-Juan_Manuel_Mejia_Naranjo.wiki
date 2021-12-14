@@ -31,9 +31,9 @@
 * [CU_MT_7: Calificar evaluación](https://docs.google.com/spreadsheets/d/1b8ou5jd8YJrdw2i0JTmKnn2K87HK6HSX/edit#gid=2041222594)
 * [CU_INFO_5:  Mostrar porcentaje de avance](https://docs.google.com/spreadsheets/d/1b8ou5jd8YJrdw2i0JTmKnn2K87HK6HSX/edit#gid=437948162)
 
+![CU_4](https://github.com/juanmaNaranjo/ingesoft-Juan_Manuel_Mejia_Naranjo/blob/main/wiki_imagenes/casos_de_uso/CURSO.png)
+
+
 
 # DESCRIPCION DE LOS CASOS DE USO:
 ### [CASOS DE USO](https://docs.google.com/spreadsheets/d/1b8ou5jd8YJrdw2i0JTmKnn2K87HK6HSX/edit?usp=sharing&ouid=104902491211976805867&rtpof=true&sd=true)
-
-
-![CU_4](https://github.com/juanmaNaranjo/ingesoft-Juan_Manuel_Mejia_Naranjo/blob/main/wiki_imagenes/casos_de_uso/CURSO.png)
