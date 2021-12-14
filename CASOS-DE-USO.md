@@ -1,6 +1,6 @@
 # CU_1
-* CU_INFO_1: Iniciar sesión
-* CU_G_2: Validar información
+* [CU_INFO_1: Iniciar sesión](https://docs.google.com/spreadsheets/d/1b8ou5jd8YJrdw2i0JTmKnn2K87HK6HSX/edit#gid=1769846091)
+* [CU_G_2: Validar información](https://docs.google.com/spreadsheets/d/1b8ou5jd8YJrdw2i0JTmKnn2K87HK6HSX/edit#gid=2046753865)
 * CU_MT_1: Mostrar cursos disponibles 
 * CU_MT_2: Matricular curso
 * CU_G_2: Validar información
