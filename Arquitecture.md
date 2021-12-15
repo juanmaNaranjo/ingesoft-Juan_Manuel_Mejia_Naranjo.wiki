@@ -3,7 +3,7 @@
 
 ![VDS](https://github.com/juanmaNaranjo/ingesoft-Juan_Manuel_Mejia_Naranjo/blob/main/wiki_imagenes/arquitectura_software/VISTA%20DE%20DESARROLLO.png)
 
-###DIAGRAMA DE PAQUTES
+### DIAGRAMA DE PAQUTES
 ![DP](https://github.com/juanmaNaranjo/ingesoft-Juan_Manuel_Mejia_Naranjo/blob/main/wiki_imagenes/arquitectura_software/paquetes.png)
 
 ### DIAGRAMA DE ACTIVIDADES
